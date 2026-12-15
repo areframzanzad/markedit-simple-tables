@@ -34,20 +34,7 @@ Sorting rewrites the row order in the file, and ⌘Z undoes it.
 2. Put it in `~/Library/Containers/app.cyan.markedit/Data/Documents/scripts/`.
 3. Quit MarkEdit (⌘Q) and open it again.
 
-From a clone of this repository, `npm run install-script` copies the file there for you.
-
 To uninstall, delete the file from that folder and restart MarkEdit.
-
-## Development
-
-There's no build step: the script is plain CommonJS that loads the CodeMirror modules MarkEdit already ships.
-
-```sh
-npm install
-npm test
-```
-
-The tests run the extension in a simulated browser (jsdom) against `test/sample.md`.
 
 ## License
 
